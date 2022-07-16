@@ -44,7 +44,7 @@ name: ExamplePlugin
 version: 1.0
 author: author
 main: your.main.path.here
-depends: [MC-Auth-with-VK] # Используйте это если ваш плагин использует MC-Auth-with-VK, но может работать без него
+depends: [mcAuth] # Используйте это если ваш плагин использует MC-Auth-with-VK, но может работать без него
 ```
 **Пример Depend**:
 ```yaml
@@ -52,7 +52,7 @@ name: ExamplePlugin
 version: 1.0
 author: author
 main: your.main.path.here
-softDepends: [MC-Auth-with-VK] # Используйте это если ваш не плагин работает без MC-Auth-with-VK
+softDepends: [mcAuth] # Используйте это если ваш плагин работает без MC-Auth-with-VK
 ```
 
 ***
