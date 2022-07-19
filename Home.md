@@ -17,7 +17,7 @@
   * **[Project-Setup](https://github.com/U61vashka/MC-Auth-with-VK/wiki/Dev#project-setup)**
     * **[Maven](https://github.com/U61vashka/MC-Auth-with-VK/wiki/Dev#maven)**
     * **[Gradle](https://github.com/U61vashka/MC-Auth-with-VK/wiki/Dev#gradle)**
-  * **[Depending plugin](https://github.com/U61vashka/MC-Auth-with-VK/wiki/_new#depending-in-pluginymlbungeeyml)**
+    * **[Depending plugin](https://github.com/U61vashka/MC-Auth-with-Link/wiki/Dev#depending-in-pluginymlbungeeyml)**
 ## [FAQ](https://github.com/U61vashka/MC-Auth-with-VK/wiki/FAQ)
 
 ***
